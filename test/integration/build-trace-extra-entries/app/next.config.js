@@ -29,4 +29,4 @@ module.exports = {
       '/route1': ['public/exclude-me/**/*'],
     },
   },
-}
+};

@@ -12,4 +12,4 @@ module.exports = {
       validator: require.resolve('../../lib/amp-validator-wasm.js'),
     },
   },
-}
+};

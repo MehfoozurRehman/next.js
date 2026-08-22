@@ -4,4 +4,4 @@ module.exports = {
       validator: require.resolve('./amp-validator-wasm.js'),
     },
   },
-}
+};

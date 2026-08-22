@@ -7,4 +7,4 @@ module.exports = {
       'dual-pkg-optout',
     ],
   },
-}
+};

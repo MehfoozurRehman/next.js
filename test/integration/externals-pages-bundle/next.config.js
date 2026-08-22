@@ -3,4 +3,4 @@ module.exports = {
     bundlePagesExternals: true,
     serverComponentsExternalPackages: ['opted-out-external-package'],
   },
-}
+};

@@ -9,4 +9,4 @@ module.exports = {
       allowedOrigins: ['localhost:41831'],
     },
   },
-}
+};
