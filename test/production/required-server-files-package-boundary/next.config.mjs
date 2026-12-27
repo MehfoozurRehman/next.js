@@ -6,4 +6,4 @@ const nextConfig = {
   adapterPath: require.resolve('./my-adapter.mjs'),
 }
 
-export default nextConfig
+export default nextConfig;

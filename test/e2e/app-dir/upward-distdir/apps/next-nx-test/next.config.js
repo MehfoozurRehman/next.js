@@ -5,4 +5,4 @@ module.exports = {
   turbopack: {
     root: path.join(__dirname, '../..'),
   },
-}
+};

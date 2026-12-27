@@ -17,4 +17,4 @@ if (process.env.BENCH_DEV_VALIDATION_WORKER === 'false') {
   }
 }
 
-module.exports = nextConfig
+module.exports = nextConfig;

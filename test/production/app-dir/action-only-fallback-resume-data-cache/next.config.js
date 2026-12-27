@@ -10,4 +10,4 @@ const nextConfig = {
     : undefined,
 }
 
-module.exports = nextConfig
+module.exports = nextConfig;

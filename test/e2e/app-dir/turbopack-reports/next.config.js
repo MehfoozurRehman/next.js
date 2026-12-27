@@ -10,4 +10,4 @@ const nextConfig = {
   serverExternalPackages: ['native-addon'],
 }
 
-module.exports = nextConfig
+module.exports = nextConfig;

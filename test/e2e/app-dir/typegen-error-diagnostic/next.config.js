@@ -22,4 +22,4 @@ if (!process.env.SOME_REQUIRED_TOKEN) {
  */
 const nextConfig = {}
 
-module.exports = nextConfig
+module.exports = nextConfig;

@@ -7,4 +7,4 @@ const nextConfig = {
   expireTime: 10,
 }
 
-module.exports = nextConfig
+module.exports = nextConfig;

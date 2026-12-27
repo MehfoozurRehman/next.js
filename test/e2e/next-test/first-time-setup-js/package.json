@@ -2,9 +2,9 @@
   "name": "next-testmode-integration-test-first-time-setup-js",
   "private": "true",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node initiate && next dev",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start"
   },
   "dependencies": {
     "next": "canary",

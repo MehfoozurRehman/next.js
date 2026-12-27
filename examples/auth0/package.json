@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node initiate && next",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start"
   },
   "dependencies": {
     "@auth0/nextjs-auth0": "^2.2.0",

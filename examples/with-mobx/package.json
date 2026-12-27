@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "dev": "node initiate && next dev",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start"
   },
   "dependencies": {
     "mobx": "^6.6.1",

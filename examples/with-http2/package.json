@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "node server.js",
-    "build": "next build",
-    "start": "cross-env NODE_ENV=production node server.js"
+    "dev": "node initiate && node server.js",
+    "build": "node initiate && next build",
+    "start": "node initiate && cross-env NODE_ENV=production node server.js"
   },
   "dependencies": {
     "cross-env": "^7.0.2",

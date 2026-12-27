@@ -2,11 +2,11 @@
   "private": true,
   "scripts": {
     "prestart": "yarn build:mesh",
-    "start": "next dev",
+    "start": "node initiate && next dev",
     "prebuild": "yarn build:mesh",
-    "build": "next build",
-    "start:prod": "next start",
-    "build:mesh": "mesh build"
+    "build": "node initiate && next build",
+    "start:prod": "node initiate && next start",
+    "build:mesh": "node initiate && mesh build"
   },
   "dependencies": {
     "@graphql-mesh/cli": "0.68.1",

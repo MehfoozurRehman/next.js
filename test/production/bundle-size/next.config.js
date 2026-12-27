@@ -4,4 +4,4 @@ module.exports = {
   experimental: {
     supportsImmutableAssets: true,
   },
-}
+};

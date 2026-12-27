@@ -1,12 +1,12 @@
 {
   "private": true,
   "scripts": {
-    "dev": "npm-run-all --parallel dev:backend dev:frontend",
-    "build": "tsc && next build",
-    "dev:backend": "convex dev",
-    "dev:frontend": "next dev",
+    "dev": "node initiate && npm-run-all --parallel dev:backend dev:frontend",
+    "build": "node initiate && tsc && next build",
+    "dev:backend": "node initiate && convex dev",
+    "dev:frontend": "node initiate && next dev",
     "predev": "convex dev --until-success",
-    "start": "next start"
+    "start": "node initiate && next start"
   },
   "dependencies": {
     "convex": "^1.12.0",

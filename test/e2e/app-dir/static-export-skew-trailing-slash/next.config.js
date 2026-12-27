@@ -7,4 +7,4 @@ const nextConfig = {
   generateBuildId: async () => 'current-build-id',
 }
 
-module.exports = nextConfig
+module.exports = nextConfig;

@@ -3,4 +3,4 @@ module.exports = {
     config.devtool = 'cheap-module-source-map'
     return config
   },
-}
+};

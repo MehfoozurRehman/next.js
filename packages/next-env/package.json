@@ -21,11 +21,11 @@
     "dist"
   ],
   "scripts": {
-    "dev": "ncc build ./index.ts -w -o dist/",
+    "dev": "node initiate && ncc build ./index.ts -w -o dist/",
     "prebuild:source": "node ../../scripts/rm.mjs dist",
     "types": "tsc --declaration --emitDeclarationOnly --declarationDir dist",
-    "build:source": "ncc build ./index.ts -o ./dist/ --minify --no-cache --no-source-map-register",
-    "build": "pnpm build:source && pnpm types",
+    "build:source": "node initiate && ncc build ./index.ts -o ./dist/ --minify --no-cache --no-source-map-register",
+    "build": "node initiate && pnpm build:source && pnpm types",
     "pack-for-isolated-tests": "pnpm pack --out ./packed.tgz"
   },
   "devDependencies": {

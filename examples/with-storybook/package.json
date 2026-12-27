@@ -1,12 +1,12 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node initiate && next dev",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start",
     "lint": "eslint .",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "node initiate && storybook build"
   },
   "dependencies": {
     "next": "14.2.2",

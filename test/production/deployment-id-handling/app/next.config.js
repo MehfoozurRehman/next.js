@@ -15,4 +15,4 @@ module.exports = {
     process.env.NEXT_ADAPTER_PATH ?? require.resolve('./my-adapter.mjs'),
   // To generate all sourcemaps and ensure that they are content hashed
   productionBrowserSourceMaps: true,
-}
+};

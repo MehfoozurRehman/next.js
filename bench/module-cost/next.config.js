@@ -15,4 +15,4 @@ module.exports = {
     config.optimization.concatenateModules = false
     return config
   },
-}
+};

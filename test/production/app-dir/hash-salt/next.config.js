@@ -7,4 +7,4 @@ module.exports = {
       process.env.EXPERIMENTAL_OUTPUT_HASH_SALT_CONFIG || undefined,
   },
   adapterPath: require.resolve('./my-adapter.mjs'),
-}
+};

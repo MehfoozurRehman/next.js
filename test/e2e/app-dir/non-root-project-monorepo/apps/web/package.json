@@ -5,8 +5,8 @@
     "my-package": "workspace:*"
   },
   "scripts": {
-    "dev": "next dev",
-    "start": "next start",
-    "build": "next build"
+    "dev": "node initiate && next dev",
+    "start": "node initiate && next start",
+    "build": "node initiate && next build"
   }
 }

@@ -15,4 +15,4 @@ const nextConfig = {
     process.env.NODE_ENV === 'development' ? developmentRewrites : undefined,
 }
 
-export default nextConfig
+export default nextConfig;

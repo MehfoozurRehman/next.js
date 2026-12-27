@@ -5,4 +5,4 @@ module.exports = {
     turbopackMinify: false,
     turbopackScopeHoisting: false,
   },
-}
+};

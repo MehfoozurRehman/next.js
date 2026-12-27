@@ -8,4 +8,4 @@ module.exports = {
     serverActions: { bodySizeLimit: '2mb' },
   },
   output: 'standalone',
-}
+};

@@ -4,4 +4,4 @@ const config = {
     ignoreBuildErrors: false,
   },
 }
-module.exports = config
+module.exports = config;

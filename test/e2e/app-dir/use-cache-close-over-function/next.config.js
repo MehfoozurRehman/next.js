@@ -6,4 +6,4 @@ const nextConfig = {
   experimental: { serverSourceMaps: true },
 }
 
-module.exports = nextConfig
+module.exports = nextConfig;

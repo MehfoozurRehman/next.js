@@ -4,4 +4,4 @@ module.exports = {
       buildTimeThresholdMs: 50,
     },
   },
-}
+};

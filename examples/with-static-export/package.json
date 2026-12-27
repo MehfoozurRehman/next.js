@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next",
-    "build": "next build",
-    "start": "serve out"
+    "dev": "node initiate && next",
+    "build": "node initiate && next build",
+    "start": "node initiate && serve out"
   },
   "dependencies": {
     "@types/node": "^18.11.5",

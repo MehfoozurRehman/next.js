@@ -97,4 +97,4 @@ module.exports = async function createConfigWithGates() {
   // SWC transformer that `next/jest` configured, keeping next/jest's SWC
   // options as the single source of truth. See test/lib/gate/.
   return withGateTransformer(await createConfig())
-}
+};

@@ -81,13 +81,13 @@
     "next": "./dist/bin/next"
   },
   "scripts": {
-    "dev": "cross-env NEXT_SERVER_NO_MANGLE=1 taskr",
-    "build": "taskr release",
+    "dev": "node initiate && cross-env NEXT_SERVER_NO_MANGLE=1 taskr",
+    "build": "node initiate && taskr release",
     "types": "tsc --project tsconfig.build.json --declaration --emitDeclarationOnly --stripInternal --declarationDir dist",
     "typescript": "tsec --noEmit",
     "ncc-compiled": "taskr ncc",
     "storybook": "BROWSER=none storybook dev -p 6006",
-    "build-storybook": "storybook build",
+    "build-storybook": "node initiate && storybook build",
     "test-storybook": "test-storybook",
     "pack-for-isolated-tests": "pnpm pack --out ./packed.tgz"
   },

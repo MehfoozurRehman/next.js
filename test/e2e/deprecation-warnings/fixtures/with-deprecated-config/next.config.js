@@ -8,4 +8,4 @@ module.exports = {
     middlewareClientMaxBodySize: '5mb',
     externalMiddlewareRewritesResolve: true,
   },
-}
+};

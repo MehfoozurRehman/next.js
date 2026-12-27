@@ -6,4 +6,4 @@ const nextConfig = {
   serverExternalPackages: ['external-esm-pkg-with-async-import'],
 }
 
-module.exports = nextConfig
+module.exports = nextConfig;

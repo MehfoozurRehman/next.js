@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev-turbopack": "next dev --turbopack",
-    "dev-webpack": "next dev --webpack",
-    "build-turbopack": "next build --turbopack",
-    "build-webpack": "next build --webpack",
-    "start-turbopack": "next start",
-    "start-webpack": "next start",
-    "build-application": "next build",
-    "start-application": "next start"
+    "dev-turbopack": "node initiate && next dev --turbopack",
+    "dev-webpack": "node initiate && next dev --webpack",
+    "build-turbopack": "node initiate && next build --turbopack",
+    "build-webpack": "node initiate && next build --webpack",
+    "start-turbopack": "node initiate && next start",
+    "start-webpack": "node initiate && next start",
+    "build-application": "node initiate && next build",
+    "start-application": "node initiate && next start"
   },
   "dependencies": {
     "@mantine/core": "^7.10.1",

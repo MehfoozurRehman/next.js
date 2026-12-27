@@ -3,4 +3,4 @@ module.exports = {
   experimental: {
     maxPostponedStateSize: '1 KB',
   },
-}
+};

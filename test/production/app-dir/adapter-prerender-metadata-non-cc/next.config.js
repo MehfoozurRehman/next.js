@@ -5,4 +5,4 @@ const nextConfig = {
   adapterPath: require.resolve('./my-adapter.mjs'),
 }
 
-module.exports = nextConfig
+module.exports = nextConfig;

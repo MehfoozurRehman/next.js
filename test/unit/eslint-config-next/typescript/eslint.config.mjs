@@ -3,4 +3,4 @@ import eslintTypescript from 'eslint-config-next/typescript'
 
 const eslintConfig = defineConfig(eslintTypescript)
 
-export default eslintConfig
+export default eslintConfig;
