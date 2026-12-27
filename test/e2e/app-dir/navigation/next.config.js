@@ -18,4 +18,4 @@ module.exports = {
     // is updated (or until the flag is removed).
     optimisticRouting: false,
   },
-};
+}

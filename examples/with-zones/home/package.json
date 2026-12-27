@@ -2,9 +2,9 @@
   "name": "home",
   "private": true,
   "scripts": {
-    "dev": "node initiate && next dev",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
     "test": "jest --watch"
   },
   "dependencies": {

@@ -6,4 +6,4 @@ module.exports = {
       'https://raw.githubusercontent.com/vercel/next.js/canary/',
     ],
   },
-};
+}

@@ -6,4 +6,4 @@ const nextConfig = {
   htmlLimitedBots: /MyBot/i,
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

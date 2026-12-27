@@ -6,4 +6,4 @@ const nextConfig = {
   experimental: { hideLogsAfterAbort: true },
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

@@ -6,4 +6,4 @@ module.exports = {
     useTypeScriptCli: false,
     webpackBuildWorker: true,
   },
-};
+}

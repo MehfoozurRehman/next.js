@@ -3,4 +3,4 @@
 // https://github.com/vercel/next.js/issues/97135 requires no rewrites, no
 // cacheComponents, and no special flags. Optimistic routing (Known Routes
 // discovery) is enabled by default.
-module.exports = {};
+module.exports = {}

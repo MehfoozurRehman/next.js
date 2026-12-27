@@ -7,8 +7,8 @@
     "webpack-stats-plugin": "^1.1.0"
   },
   "scripts": {
-    "dev": "node initiate && next dev",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
   }
 }

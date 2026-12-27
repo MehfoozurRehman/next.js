@@ -33,4 +33,4 @@ const nextConfig = {
   output: process.env.TEST_EXPORT ? 'export' : undefined,
 }
 
-export default nextConfig;
+export default nextConfig

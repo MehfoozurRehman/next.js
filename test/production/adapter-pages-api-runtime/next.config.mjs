@@ -8,4 +8,4 @@ const nextConfig = {
   serverExternalPackages: ['test-storyblok-external'],
 }
 
-export default nextConfig;
+export default nextConfig

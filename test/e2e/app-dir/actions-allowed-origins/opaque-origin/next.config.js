@@ -24,4 +24,4 @@ module.exports = {
       allowedOrigins: allowOpaqueOrigin ? ['null'] : [],
     },
   },
-};
+}

@@ -8,4 +8,4 @@ module.exports = {
     // turbopackScopeHoisting: false,
   },
   adapterPath: process.env.NEXT_ADAPTER_PATH,
-};
+}

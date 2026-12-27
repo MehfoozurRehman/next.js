@@ -7,4 +7,4 @@ const nextConfig = {
   serverExternalPackages: ['single-context-addon'],
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

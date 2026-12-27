@@ -5,4 +5,4 @@ module.exports = {
     path: 'https://next-data-api-endpoint.vercel.app/next-image-legacy/',
     loader: 'imgix',
   },
-};
+}

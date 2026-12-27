@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "node initiate && next dev --turbopack",
-    "build": "node initiate && oxlint --type-aware && next build",
-    "start": "node initiate && next start",
+    "dev": "next dev --turbopack",
+    "build": "oxlint --type-aware && next build",
+    "start": "next start",
     "lint": "oxlint --type-aware"
   },
   "dependencies": {

@@ -13,4 +13,4 @@ const nextConfig = {
   serverExternalPackages: ['external-pkg'],
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

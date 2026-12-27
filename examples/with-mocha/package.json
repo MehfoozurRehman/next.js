@@ -2,9 +2,9 @@
   "private": true,
   "scripts": {
     "test": "cross-env NODE_ENV=test mocha",
-    "dev": "node initiate && next",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start"
+    "dev": "next",
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
     "next": "latest",

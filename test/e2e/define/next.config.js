@@ -11,4 +11,4 @@ module.exports = {
       'process.env.MY_MAGIC_SERVER_EXPR': 'serverbarbaz',
     },
   },
-};
+}

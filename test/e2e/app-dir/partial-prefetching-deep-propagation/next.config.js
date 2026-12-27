@@ -7,4 +7,4 @@ const nextConfig = {
   cacheComponents: true,
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

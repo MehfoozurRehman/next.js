@@ -4,4 +4,4 @@ module.exports = {
     // cacheComponents: true,
     prerenderEarlyExit: false,
   },
-};
+}

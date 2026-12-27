@@ -8,8 +8,8 @@
     "react-dom": "^18.2.0"
   },
   "scripts": {
-    "dev": "node initiate && next",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start"
+    "dev": "next",
+    "build": "next build",
+    "start": "next start"
   }
 }

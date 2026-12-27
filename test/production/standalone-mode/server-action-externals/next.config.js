@@ -6,4 +6,4 @@ const nextConfig = {
   serverExternalPackages: ['lodash', 'yocto-queue'],
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

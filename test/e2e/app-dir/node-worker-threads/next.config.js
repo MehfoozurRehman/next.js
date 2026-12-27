@@ -5,4 +5,4 @@ const nextConfig = {
   deploymentId: 'test-deployment-id',
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

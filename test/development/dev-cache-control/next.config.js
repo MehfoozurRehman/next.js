@@ -6,4 +6,4 @@ const nextConfig = {
   agentRules: false,
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

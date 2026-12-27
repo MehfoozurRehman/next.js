@@ -51,4 +51,4 @@ module.exports = {
     futureDefaults: true,
   },
   plugins: [new ReactRefreshWebpackPlugin()],
-};
+}

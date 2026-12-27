@@ -4,4 +4,4 @@ module.exports = {
     turbopackModuleIds: 'named',
     turbopackScopeHoisting: false,
   },
-};
+}

@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "build": "node initiate && next build",
-    "dev": "node initiate && next dev",
-    "start": "node initiate && next start"
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start"
   },
   "dependencies": {
     "@stitches/react": "1.2.8",

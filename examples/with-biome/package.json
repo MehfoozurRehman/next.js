@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "node initiate && next dev --turbopack",
-    "build": "node initiate && biome check && next build",
-    "start": "node initiate && next start",
+    "dev": "next dev --turbopack",
+    "build": "biome check && next build",
+    "start": "next start",
     "check": "biome check"
   },
   "dependencies": {

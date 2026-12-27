@@ -1,10 +1,10 @@
 {
   "private": true,
   "scripts": {
-    "dev": "node initiate && next dev",
+    "dev": "next dev",
     "backend": "npx grafbase@latest dev & yarn codegen",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start",
+    "build": "next build",
+    "start": "next start",
     "codegen": "graphql-codegen --watch -r dotenv/config"
   },
   "dependencies": {

@@ -6,4 +6,4 @@ const nextConfig = {
   experimental: { serverMinification: true },
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

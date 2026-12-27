@@ -10,4 +10,4 @@ const nextConfig = {
   partialPrefetching: true,
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

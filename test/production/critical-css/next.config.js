@@ -1,1 +1,1 @@
-module.exports = { experimental: { optimizeCss: true } };
+module.exports = { experimental: { optimizeCss: true } }

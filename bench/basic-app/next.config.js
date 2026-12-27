@@ -4,4 +4,4 @@ module.exports = {
   // client-reference import rows carries. Set one so import-row bytes
   // match production payloads instead of bare local chunk paths.
   deploymentId: 'dpl_BenchFixture0123456789abcdef',
-};
+}

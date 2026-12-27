@@ -23,4 +23,4 @@ const nextConfig = {
   serverExternalPackages: ['twoslash'],
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

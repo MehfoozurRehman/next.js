@@ -5,4 +5,4 @@ const nextConfig = {
   serverExternalPackages: ['foo'],
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

@@ -4,4 +4,4 @@ module.exports = {
     unknownExperimentalOption: true,
     anotherUnknownOption: 'test',
   },
-};
+}

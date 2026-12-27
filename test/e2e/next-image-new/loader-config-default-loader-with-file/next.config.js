@@ -4,4 +4,4 @@ module.exports = {
     loaderFile: './dummy-loader.js',
     qualities: [50, 75],
   },
-};
+}

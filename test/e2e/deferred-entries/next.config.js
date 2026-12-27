@@ -166,4 +166,4 @@ module.exports = {
 
     return config
   },
-};
+}

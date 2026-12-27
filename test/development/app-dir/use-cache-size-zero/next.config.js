@@ -12,4 +12,4 @@ const nextConfig = {
   cacheMaxMemorySize: 0,
 }
 
-module.exports = nextConfig;
+module.exports = nextConfig

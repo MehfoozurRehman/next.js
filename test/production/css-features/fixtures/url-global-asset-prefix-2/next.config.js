@@ -4,4 +4,4 @@ module.exports = {
   },
   productionBrowserSourceMaps: true,
   assetPrefix: '/foo/',
-};
+}

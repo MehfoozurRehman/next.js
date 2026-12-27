@@ -10,4 +10,4 @@ module.exports = {
   images: {
     invalidOption: 'bad value',
   },
-};
+}

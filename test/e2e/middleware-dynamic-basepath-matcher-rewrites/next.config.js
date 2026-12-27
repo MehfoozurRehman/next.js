@@ -5,4 +5,4 @@ module.exports = {
     // only exists to flip that build flag, it isn't expected to match.
     return [{ source: '/never-matched-rewrite', destination: '/never' }]
   },
-};
+}

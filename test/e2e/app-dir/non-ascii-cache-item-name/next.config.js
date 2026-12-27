@@ -13,4 +13,4 @@ const nextConfig = process.env.VERCEL
       cacheMaxMemorySize: 0,
     }
 
-module.exports = nextConfig;
+module.exports = nextConfig

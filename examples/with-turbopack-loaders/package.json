@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "node initiate && next --turbo",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start"
+    "dev": "next --turbo",
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
     "next": "latest",

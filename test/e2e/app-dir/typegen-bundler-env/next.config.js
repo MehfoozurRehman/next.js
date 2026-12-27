@@ -6,4 +6,4 @@ const nextConfig = {
     cssChunking: 'graph',
   },
 }
-module.exports = nextConfig;
+module.exports = nextConfig

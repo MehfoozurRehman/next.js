@@ -14,4 +14,4 @@ if (isMainThread) {
   require('single-context-addon')
 }
 
-module.exports = {};
+module.exports = {}

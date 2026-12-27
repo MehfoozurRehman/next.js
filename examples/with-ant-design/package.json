@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "node initiate && next",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start"
+    "dev": "next",
+    "build": "next build",
+    "start": "next start"
   },
   "dependencies": {
     "@ant-design/cssinjs": ">=1.21.0",

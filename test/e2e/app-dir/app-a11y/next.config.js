@@ -5,4 +5,4 @@ module.exports = {
     // test is updated (or until the flag is removed).
     optimisticRouting: false,
   },
-};
+}

@@ -17,7 +17,7 @@
   "scripts": {
     "lint": "eslint src/",
     "test": "node --import tsx --test src/**/*-test.ts",
-    "build": "node initiate && tsc"
+    "build": "tsc"
   },
   "files": [
     "dist"
