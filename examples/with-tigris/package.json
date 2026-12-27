@@ -2,10 +2,10 @@
   "private": true,
   "scripts": {
     "predev": "npm run setup",
-    "dev": "node init && next dev",
-    "build": "node init && next build",
+    "dev": "next dev",
+    "build": "next build",
     "postbuild": "npm run setup",
-    "start": "node init && next start",
+    "start": "next start",
     "setup": "npx ts-node scripts/setup.ts"
   },
   "dependencies": {

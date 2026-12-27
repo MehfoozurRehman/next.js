@@ -17,9 +17,9 @@
   ],
   "license": "MIT",
   "scripts": {
-    "build": "node init && node ../../scripts/rm.mjs dist && tsc -d -p tsconfig.json",
+    "build": "node ../../scripts/rm.mjs dist && tsc -d -p tsconfig.json",
     "prepublishOnly": "cd ../../ && turbo run build",
-    "dev": "node init && tsc -d -w -p tsconfig.json",
+    "dev": "tsc -d -w -p tsconfig.json",
     "typescript": "tsec --noEmit -p tsconfig.json"
   },
   "dependencies": {

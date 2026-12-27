@@ -76,9 +76,9 @@
     "next": "./dist/bin/next"
   },
   "scripts": {
-    "dev": "node init && taskr",
+    "dev": "taskr",
     "release": "taskr release",
-    "build": "node init && pnpm release",
+    "build": "pnpm release",
     "prepublishOnly": "cd ../../ && turbo run build",
     "types": "tsc --declaration --emitDeclarationOnly --stripInternal --declarationDir dist",
     "typescript": "tsec --noEmit",
